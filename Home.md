@@ -11,7 +11,7 @@
 * [7420: Dual 4-Input NAND Gate](7420)
 * [7421: Dual 4-Input AND Gate](7421)
 * [7432: Quad 2-Input OR Gate](7432)
-* [7432: Quad 2-Input XOR Gate](7486)
+* [7486: Quad 2-Input XOR Gate](7486)
 * [74147: 10-Line to 4-Line Priority Encoder](74147)
 * [74157: Quad 2-Line to 1-Line Data Selector](74157)
 * [74161: Synchronous 4-bit Binary Counter](74161)
