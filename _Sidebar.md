@@ -1,3 +1,3 @@
 [Home](home)
 
-[List of Chips](list)
+(List of Supported Chips)
