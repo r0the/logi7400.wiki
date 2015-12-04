@@ -1,6 +1,6 @@
-# DIP-74xx
+# 74xx
 
-DIP-74xx is a 7400 series integrated circuits library for [Logisim](www.cburch.com/logisim).
+74xx is a 7400 series integrated circuits library for [Logisim](www.cburch.com/logisim).
 
 * [List of supported chips](list)
 
