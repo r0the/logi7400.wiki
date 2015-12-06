@@ -20,6 +20,7 @@
 * [74244: Octal Buffer](74244)
 * [74247: BCD to 7-Segment Decoder](74247)
 * [744075: Triple 3-Input OR Gate](744075)
+* [744511: BCD to 7-Segment Decoder](744511)
 
 ## Design Rules
 
