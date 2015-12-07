@@ -4,26 +4,37 @@
 
 | Chip             | Description                         | Status                |
 |:-----------------| ----------------------------------- | --------------------- |
-| [7400](7400)     | Quad 2-Input NAND Gate              | Automated test passed |
-| [7402](7402)     | Quad 2-Input NOR Gate               | Automated test passed |
-| [7404](7404)     | Hex Inverter                        | Automated test passed |
-| [7408](7408)     | Quad 2-Input AND Gate               | Automated test passed |
-| [7410](7410)     | Tripe 3-Input NAND Gate             | Automated test passed |
-| [7411](7411)     | Tripe 3-Input AND Gate              | Automated test passed |
-| [7420](7420)     | Dual 4-Input NAND Gate              | Automated test passed |
-| [7421](7421)     | Dual 4-Input AND Gate               | Automated test passed |
-| [7427](7427)     | Tripe 3-Input NOR Gate              | Automated test passed |
-| [7432](7432)     | Quad 2-Input OR Gate                | Automated test passed |
-| [7486](7486)     | Quad 2-Input XOR Gate               | Automated test passed |
-| [74147](74147)   | 10-Line to 4-Line Priority Encoder  | Untested |
-| [74157](74157)   | Quad 2-Line to 1-Line Data Selector | Untested |
-| [74161](74161)   | Synchronous 4-bit Binary Counter    | Untested |
-| [74163](74163)   | Synchronous 4-bit Binary Counter    | Untested |
-| [74244](74244)   | Octal Buffer                        | Untested |
-| [74247](74247)   | BCD to 7-Segment Decoder            | Untested |
-| [74283](74283)   | 4-bit Binary Full Adder             | Untested |
-| [744075](744075) | Triple 3-Input OR Gate              |
-| [744511](744511) | BCD to 7-Segment Decoder            |
+| [7400](7400)     | quad 2-input NAND gate              | automated test passed |
+| [7402](7402)     | quad 2-input NOR gate               | automated test passed |
+| [7404](7404)     | hex inverter                        | automated test passed |
+| [7408](7408)     | quad 2-input AND gate               | automated test passed |
+| [7410](7410)     | tripe 3-input NAND gate             | automated test passed |
+| [7411](7411)     | tripe 3-input AND gate              | automated test passed |
+| [7420](7420)     | dual 4-input NAND gate              | automated test passed |
+| [7421](7421)     | dual 4-input AND gate               | automated test passed |
+| [7425](7425)     | dual 4-input NOR gate               | automated test passed |
+| [7427](7427)     | tripe 3-input NOR gate              | automated test passed |
+| [7432](7432)     | quad 2-input OR gate                | automated test passed |
+| [7485](7485)     | 4-bit magnitude comparator          | planned |
+| [7486](7486)     | quad 2-input XOR gate               | automated test passed |
+| [74147](74147)   | 10-line to 4-line priority encoder  | untested |
+| [74157](74157)   | quad 2-line to 1-line data selector | untested |
+| [74161](74161)   | synchronous 4-bit binary counter    | untested |
+| [74163](74163)   | synchronous 4-bit binary counter    | untested |
+| [74181](74181)   | 4-bit arithmetic logic Unit         | untested |
+| [74244](74244)   | octal buffer                        | untested |
+| [74247](74247)   | BCD to 7-segment decoder            | untested |
+| [74283](74283)   | 4-bit binary full adder             | untested |
+| [74373](74373)   | 8-bit transparent latch             | untested |
+| [74377](74377)   | 8-bit register with clock enable    | untested, not pure gate logic |
+| [74574](74574)   | 8-bit D-latch                       | planned |
+| [74595](74595)   | 8-bit shift register                | untested, not pure gate logic |
+| [74670](74670)   | 4 by 4 register file                | untested, not pure gate logic |
+| [744075](744075) | triple 3-input OR gate              | automated test passed |
+| [744078](744078) | 8-input OR/NOR gate                 | untested |
+| [744511](744511) | BCD to 7-segment decoder            | manual test passed |
+
+* [Gates](Gates)
 
 ## Design Rules
 
