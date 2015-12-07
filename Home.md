@@ -19,6 +19,7 @@
 * [74163: Synchronous 4-bit Binary Counter](74163)
 * [74244: Octal Buffer](74244)
 * [74247: BCD to 7-Segment Decoder](74247)
+* [74283: 4-bit Binary Full Adder](74283)
 * [744075: Triple 3-Input OR Gate](744075)
 * [744511: BCD to 7-Segment Decoder](744511)
 
