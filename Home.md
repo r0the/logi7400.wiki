@@ -17,8 +17,8 @@
 | [7432](7432)     | quad 2-input OR gate                | automated test passed |
 | [7442](7442)*    | 4-line to 10-line decimal decoder   | untested |
 | [7451](7451)*    | AND-OR-invert gates                 | untested |
-| [7474](7474)*    | dual D latch                        | untested |
-| [7476](7476)*    | dual JK flip flop                   | untested |
+| [7474](7474)     | dual D latch                        | untested |
+| [7476](7476)     | dual JK flip flop                   | untested |
 | [7485](7485)*    | 4-bit magnitude comparator          | planned |
 | [7486](7486)     | quad 2-input XOR gate               | automated test passed |
 | [74147](74147)   | 10-line to 4-line priority encoder  | automated test passed |

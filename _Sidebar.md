@@ -1,2 +1,3 @@
-[Home](home)
+[Home](Home)
 
+[Label Syntax](Labels)
