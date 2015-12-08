@@ -8,28 +8,27 @@ The label syntax is derived from the syntax of VHDL identifiers.
 
 The following characters are used for pin labels:
 
-'a' to 'z', 'A' to 'Z', '0' to '9', and '_'
+'a' to 'z', 'A' to 'Z', '0' to '9', and '\_'
 
-The first character of a label must be a letter. Upper- and lowercase letters are considered
-identical.
-
-In addition to the VHDL syntax, the underscore '_' is only allowed as last character of a label.
+The first character of a label must be a letter, the last character may not be an underscore.
+Upper- and lowercase letters are considered identical.
 
 ## Semantics
 
-Label names identify the function of the corresponding pin. Active low pins are labelled with a trailing underscore '_'.
+Label names identify the function of the corresponding pin.
 
-| Labels            | Function                   |
-|:----------------- |:-------------------------- |
-| A, B, C, D, J, K  | data input                 |
-| Q                 | data output                |
-| Q_                | inverted data output       |
-| CLK               | rising edge trigger input  |
-| CLK_              | falling edge trigger input |
-| SET               | set element to HIGH input  |
-| CLR               | set element to LOW input   |
-| VCC               | supply voltage             |
-| GND               | ground                     |
+| Labels            | Function                             |
+|:----------------- |:------------------------------------ |
+| VCC               | supply voltage                       |
+| GND               | ground                               |
+| A, B, C, D, J, K  | data input                           |
+| Q, R              | data output                          |
+| CLK               | rising or falling edge trigger input |
+| SET               | set element to HIGH input            |
+| CLR               | set element to LOW input             |
+| OE                | output enable                        |
+| CIN               | carry input                          |
+| COUT              | carry output                         |
 
 Corresponding inputs of multiple elements or multi-bit inputs and output are labelled with a letter followed by a digit:
 
